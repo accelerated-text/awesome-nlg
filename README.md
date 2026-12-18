@@ -39,6 +39,7 @@ Natural Language Generation is a broad domain with applications in chat-bots, st
 - [Plato](https://github.com/uber-research/plato-research-dialogue-system) - This is the Plato Research Dialogue System, a flexible platform for developing conversational AI agents. 
 - [RNNLG](https://github.com/shawnwun/RNNLG) - RNNLG is an open source benchmark toolkit for Natural Language Generation (NLG) in spoken dialogue system application domains.
 - [TGen](https://github.com/UFAL-DSG/tgen) - Statistical NLG for spoken dialogue systems.
+- [yoio](https://github.com/bitchballout/yoio-bot) - A Brazilian open source chatbot that generates its own replies with rules, Markov chains, a PCFG grammar and a Portuguese surface realizer, with no AI and no language model. It learns from conversation and remembers the user.
 
 ## Evaluation
 
